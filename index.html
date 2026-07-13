@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediaLog — Track Everything You Watch and Play</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <img src="/assets/medialog-logo.svg" alt="MediaLog" class="nav-logo" />
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <a
+        href="https://medialog-app.vercel.app"
+        target="_blank"
+        class="btn btn-accent"
+        >Try MediaLog →</a
+      >
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-badge">
+        <span></span>
+        Portfolio Project — Holberton School Bordeaux
+      </div>
+      <h1>One place for<br /><em>everything</em> you watch and play</h1>
+      <p>
+        Search games, films, and series. Track what you've finished, what you're
+        playing, and what's next. All in one personal dashboard.
+      </p>
+      <div class="hero-cta">
+        <a
+          href="https://medialog-app.vercel.app"
+          target="_blank"
+          class="btn btn-accent"
+          >Try it now →</a
+        >
+        <a href="#features" class="btn btn-outline">See features</a>
+      </div>
+      <div class="hero-screenshot">
+        <img src="assets/dashboard.png" alt="MediaLog dashboard" />
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <p class="section-label">Features</p>
+      <h2 class="section-title">Everything in one place</h2>
+      <p class="section-subtitle">
+        MediaLog brings together the three things you consume most, and gives
+        you real control over your list.
+      </p>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-content">
+            <span class="feature-tag tag-all">Unified Search</span>
+            <h3>Search across games, films, and series at once</h3>
+            <p>
+              One search bar. Results from IGDB and TMDB, sorted by relevance.
+              Find what you're looking for without switching between apps or
+              tabs.
+            </p>
+          </div>
+          <div class="feature-media">
+            <img src="assets/search.png" alt="MediaLog dashboard" />
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card reverse">
+          <div class="feature-content">
+            <span class="feature-tag tag-game">Rich Metadata</span>
+            <h3>Track the details that actually matter</h3>
+            <p>
+              Platform, dates, playtime, completion percentage, personal note,
+              half-star rating. Every entry is yours to describe exactly as you
+              experienced it.
+            </p>
+          </div>
+          <div class="feature-media">
+            <img src="assets/entrymodal.png" alt="MediaLog dashboard" />
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-content">
+            <span class="feature-tag tag-series">Your Dashboard</span>
+            <h3>A personal view of your entire media history</h3>
+            <p>
+              Entries organized by status, Planned, In Progress, Done. Filter by
+              media type, sort by date or rating, and add anything directly from
+              the dashboard.
+            </p>
+          </div>
+          <div class="feature-media">
+            <img src="assets/dashboard.png" alt="MediaLog dashboard" />
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card reverse">
+          <div class="feature-content">
+            <span class="feature-tag tag-movie">Media Details</span>
+            <h3>Deep dive into any title</h3>
+            <p>
+              Full details page for every game, film, or series, summary,
+              genres, cast, ratings from users and press, platforms, and
+              screenshots. Everything you need before deciding to add it to your
+              list.
+            </p>
+          </div>
+          <div class="feature-media">
+            <img src="assets/details.png" alt="MediaLog dashboard" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO VIDEO -->
+    <section id="demo">
+      <p class="section-label">Demo</p>
+      <h2 class="section-title">See it in action</h2>
+      <p class="section-subtitle" style="margin-bottom: 2.5rem">
+        A quick walkthrough of the core features, from searching to tracking.
+      </p>
+      <div class="video-wrapper">
+        <!-- Replace src with your YouTube embed URL -->
+        <!-- <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen></iframe> -->
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/uyYoONF-n2g?si=nw5r72RTOFbAREsV"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <p class="section-label">About</p>
+      <h2 class="section-title">Why I built this</h2>
+
+      <div class="about-grid">
+        <div class="about-story">
+          <p>
+            I like keeping a trace of everything I consume. But there was no app
+            that handled games, films, and series together, with your own
+            account and your own data. So I built one.
+          </p>
+          <p>
+            This project was built over 8 weeks as part of my portfolio at
+            <a href="https://www.holbertonschool.com" target="_blank"
+              >Holberton School Bordeaux</a
+            >. It's a full-stack web application, React on the front, Express
+            and PostgreSQL on the back, with real integrations to IGDB and TMDB.
+          </p>
+          <a
+            href="https://github.com/AGoutieras/MediaLog"
+            target="_blank"
+            class="repo-link"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"
+              />
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+
+        <div class="about-links">
+          <h3>Team</h3>
+          <div class="team-card">
+            <p class="team-card-name">Anthony Goutieras</p>
+            <p class="team-card-role">
+              Full-Stack Developer — Holberton School Bordeaux
+            </p>
+            <div class="team-socials">
+              <a
+                href="https://www.linkedin.com/in/anthony-goutieras"
+                target="_blank"
+              >
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/AGoutieras" target="_blank">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"
+                  />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>2026 MediaLog — Anthony Goutieras</p>
+      <div style="display: flex; gap: 1.5rem">
+        <a href="https://github.com/AGoutieras/MediaLog" target="_blank"
+          >GitHub</a
+        >
+        <a href="https://www.holbertonschool.fr/" target="_blank"
+          >Holberton School</a
+        >
+      </div>
+    </footer>
+    <script>
+      document.querySelectorAll('.feature-media img').forEach(img => {
+        img.style.cursor = 'zoom-in'
+        img.addEventListener('click', () => {
+          const overlay = document.createElement('div')
+          overlay.style.cssText =
+            'position:fixed;inset:0;background:rgba(0,0,0,0);backdrop-filter:blur(0px);display:flex;align-items:center;justify-content:center;z-index:1000;cursor:zoom-out;transition:background 0.25s,backdrop-filter 0.25s'
+          const clone = document.createElement('img')
+          clone.src = img.src
+          clone.style.cssText =
+            'max-width:90vw;max-height:90vh;border-radius:12px;box-shadow:0 40px 80px rgba(0,0,0,0.8);transform:scale(0.85);opacity:0;transition:transform 0.25s cubic-bezier(0.34,1.56,0.64,1),opacity 0.2s'
+          overlay.appendChild(clone)
+          overlay.addEventListener('click', () => {
+            clone.style.transform = 'scale(0.85)'
+            clone.style.opacity = '0'
+            overlay.style.background = 'rgba(0,0,0,0)'
+            overlay.style.backdropFilter = 'blur(0px)'
+            setTimeout(() => overlay.remove(), 250)
+          })
+          document.body.appendChild(overlay)
+          requestAnimationFrame(() => {
+            overlay.style.background = 'rgba(0,0,0,0.85)'
+            overlay.style.backdropFilter = 'blur(8px)'
+            clone.style.transform = 'scale(1)'
+            clone.style.opacity = '1'
+          })
+        })
+      })
+    </script>
+  </body>
+</html>
